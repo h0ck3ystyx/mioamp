@@ -18,7 +18,7 @@ let package = Package(
         .library(name: "MioAmpMacIntegration", targets: ["MacIntegration"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.20"),
+        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.21"),
     ],
     targets: [
         .target(
